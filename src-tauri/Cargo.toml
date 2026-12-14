@@ -36,4 +36,4 @@ objc2-app-kit = { version = "0.3.2", features = ["NSAppearance", "NSColor", "NSR
 objc2-foundation = { version = "0.3.2", features = ["NSArray", "NSLocale", "NSString", "NSUserDefaults"] }
 
 [target.'cfg(target_os = "windows")'.dependencies]
-windows-sys = { version = "0.61.2", features = ["Win32_Globalization", "Win32_System_Console", "Win32_System_Registry"] }
+windows-sys = { version = "0.101.0", features = ["Win32_Globalization", "Win32_System_Console", "Win32_System_Registry"] }
